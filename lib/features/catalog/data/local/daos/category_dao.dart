@@ -6,7 +6,6 @@ final class CategoryDao {
   const CategoryDao(this._db);
 
   final db.AppDatabase _db;
-
   Future<List<db.Category>> all() => (_db.select(_db.categories)
         ..where((t) => t.deletedAt.isNull())
         ..orderBy([(t) => OrderingTerm.asc(t.name)]))

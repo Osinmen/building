@@ -1,0 +1,1 @@
+//this is the base of the design of the application where all the color and the texttheme are going to be defined
